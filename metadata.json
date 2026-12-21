@@ -1,0 +1,6 @@
+{
+  "name": "Aetheris Audio Lab",
+  "description": "Simulador interactivo de ingeniería de sonido en vivo: acústica de recintos, propagación de ondas, consola digital, flujo de señal y ruteo FOH/IEM en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
